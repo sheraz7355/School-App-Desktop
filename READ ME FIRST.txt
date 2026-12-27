@@ -1,0 +1,49 @@
+SCHOOL APP FOR WINDOWS
+
+Needs: 64-bit Windows 10 or 11. No internet, no administrator password.
+
+INSTALL
+1. Copy "School App Setup.exe" to the PC (USB stick is fine).
+2. Double-click it. It installs, puts the "School App" icon on the desktop and opens the app.
+   Windows may say "Windows protected your PC", because the file has no paid signature:
+   click "More info", then "Run anyway".
+3. The first time, enter the school's name and make the principal's login.
+
+USE
+Click the School App icon. Close the window to close the app.
+
+PRINTER
+Install the printer in Windows as usual. Press Print in the app and choose it.
+
+FINGERPRINT MACHINE
+Connect the machine and the PC to the same network (same router).
+In the app: Attendance > Fingerprint machine > find the machine, then give each person their number.
+The app collects the records by itself every 5 minutes while it is open. While it is closed, the
+machine keeps them and the app collects them the next time.
+Works with ZKTeco-type machines (port 4370), or with the attlog.dat file from a USB stick.
+
+ONE COMPUTER ONLY
+The installed app runs only on the computer where the setup file was run. Copied to another PC it
+does not open. You can delete the setup file from the school's PC; the app keeps working.
+Keep the setup file yourself in a safe place (USB stick): you need it for a new PC, after Windows is
+installed again, or after a new main board. Whoever has the setup file can install the app.
+The records folder is not locked: protect the PC with a Windows password.
+
+MOVE TO A NEW PC
+Run the setup file on the new PC and close the app. Copy the "data" folder (see below) from the old
+PC to the same place on the new one, and open the app.
+
+RECORDS AND BACKUP
+Everything stays on this PC, for the Windows user who installed it, in:
+   %LOCALAPPDATA%\School App\data      (paste this in the address bar of a folder window)
+A backup is made each day the app is opened, in the "backups" folder there. If the PC breaks, those
+are lost too, so often download one onto a USB stick: Settings > Overview > Download backup.
+
+UPDATE
+Run the new setup file. The records stay.
+
+REMOVE
+Windows Settings > Apps > School App > Uninstall. The records stay.
+
+IF SOMETHING DOES NOT WORK
+Send a photo of the message and this file: %LOCALAPPDATA%\School App\log.txt
