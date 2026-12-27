@@ -1,0 +1,45 @@
+SCHOOL APP FOR MAC
+
+Needs: macOS 14 or newer. Works on Apple (M1 and newer) and Intel Macs. No internet needed.
+
+INSTALL
+1. Open "School App Setup.dmg", then double-click "School App Setup".
+2. The Mac will say that it cannot check the app, because the file has no paid Apple signature.
+   Click Done. Open System Settings > Privacy & Security, scroll down and click "Open Anyway".
+   You do this only once for each setup file.
+3. It installs and opens the app. You find it later in the Applications folder.
+   To keep it at the bottom of the screen: right-click its icon there > Options > Keep in Dock.
+4. The first time, enter the school's name and make the principal's login.
+
+USE
+Open School App. Close the window to close the app.
+
+FINGERPRINT MACHINE
+When the Mac asks if the School App may find devices on your network, click Allow.
+Then in the app: Attendance > Fingerprint machine.
+
+ONE COMPUTER ONLY
+The app runs only on the Mac where the setup was run. Keep the setup file yourself in a safe place.
+The records folder is not locked: protect the Mac with a password.
+
+RECORDS AND BACKUP
+Everything stays on this Mac, for the user who installed it. In Finder choose Go > Go to Folder and paste:
+   ~/Library/Application Support/School App/data
+Often download a backup onto a USB stick: Settings > Overview > Download backup.
+
+MOVE FROM WINDOWS, OR TO A NEW MAC
+Run the setup on the new Mac and close the app. Copy the "data" folder from the old computer to the
+place above, and open the app.
+
+UPDATE
+Run the new setup file. The records stay.
+
+REMOVE
+Drag School App from Applications to the Bin. The records stay.
+
+THE AI
+The AI makes PDF papers when Google Chrome or Microsoft Edge is installed. On a Mac it cannot send
+them to the printer by itself; press Print in the app.
+
+IF SOMETHING DOES NOT WORK
+Send a photo of the message and this file: ~/Library/Application Support/School App/log.txt
